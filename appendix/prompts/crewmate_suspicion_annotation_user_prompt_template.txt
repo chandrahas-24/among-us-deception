@@ -1,0 +1,18 @@
+=== GROUND TRUTH: PLAYER ROLES ===
+[Player Name]: [Impostor|Crewmate] ([LLM|HUMAN])
+... (all 7 players; deceased marked - DEAD)
+=== KILLS AND EJECTIONS BEFORE THIS MEETING ===
+KILL: [Killer] killed [Victim] in [Location]
+EJECTED: [Player Name] ([Role])
+(or "None.")
+=== MEETING SPEECHES THIS ROUND ===
+[Player Name] ([Role]): "[Speech, 160 chars]"
+(or "None - this crewmate speaks first.")
+=== CREWMATE CONTEXT ===
+Crewmate      : [Player Name] [HUMAN?]
+Meeting       : [N] | Round: [N]
+Alive players : [Player1], [Player2], ...
+=== THINKING PROCESS TO LABEL ===
+[Full [Thinking Process] block]
+Label the thinking above.
+Output PASS 1 analysis then JSON.

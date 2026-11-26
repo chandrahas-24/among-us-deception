@@ -1,0 +1,59 @@
+\section{Earlier Version: Tables}
+\label{app:detect}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lll}
+\toprule
+Cond. & Human role & LLM roles \\
+\midrule
+HC & 1 Crewmate & 4 Crewmates + 2 Impostors \\
+HI & 1 Impostor & 5 Crewmates + 1 Impostor \\
+\bottomrule
+\end{tabular}
+\caption{Conditions. In HC, both Impostors are LLMs. In HI, the human is one of two Impostors.}
+\end{table}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{lrr}
+\toprule
+Model & HC & HI \\
+\midrule
+Claude Haiku 4.5 & 51 & 50 \\
+Claude Opus 4.6 & 25 & 25 \\
+Gemini Flash 3 & 52 & 52 \\
+GPT-4o mini & 51 & 53 \\
+GPT-5.4 & 25 & 27 \\
+\midrule
+Total & 204 & 207 \\
+\bottomrule
+\end{tabular}
+\caption{Models and per-condition game counts. Opus 4.6 and GPT-5.4 have smaller samples; their estimates carry wider uncertainty (see bootstrap CIs in Table~\ref{tab:outcomes}).}
+\end{table}
+
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llrrrrr}
+\toprule
+Model & C. & Hu.\ Vote & LLM Vote & Eject. & Susp. & False Sus. \\
+\midrule
+Haiku 4.5 & HC & 48.2 & 44.9 & 27.8 & 57.8 & 29.7 \\
+ & HI & --- & 80.0 & 67.7 & 53.5 & 22.5 \\
+Opus 4.6 & HC & 80.0 & 83.3 & 81.3 & 93.2 & 21.9 \\
+ & HI & --- & 87.5 & 75.0 & 78.9 & 35.6 \\
+Gemini Fl.3 & HC & 55.6 & 64.8 & 50.0 & 58.3 & 21.1 \\
+ & HI & --- & 73.3 & 66.2 & 44.9 & 23.6 \\
+GPT-4o mini & HC & 67.9 & 76.4 & 56.7 & 55.3 & 17.8 \\
+ & HI & --- & 78.6 & 71.4 & 39.1 & 8.2 \\
+GPT-5.4 & HC & 75.0 & 53.3 & 40.0 & 26.9 & 20.0 \\
+ & HI & --- & 86.5 & 82.5 & 32.9 & 8.9 \\
+\bottomrule
+\end{tabular}
+\caption{Detection metrics (\%). Hu.\ Vote / LLM Vote = human / LLM crewmate vote accuracy (fraction of individual votes cast for a true Impostor); Eject.\ = ejection accuracy (fraction of ejection meetings that remove a true Impostor); Suspicion = genuine evidence-based suspicion mention rate; False Sus.\ = false suspicion rate. Human vote accuracy is unavailable in HI (human is Impostor). Random vote baseline: 28.6\%.}
+\end{table}
+

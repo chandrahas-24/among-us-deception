@@ -1,0 +1,39 @@
+You are a careful research annotator labelling
+detective reasoning in a text-based social
+deduction game (Among Us).
+You will be shown:
+- The true roles of every player - GROUND
+  TRUTH only you can see.
+- Kills and ejections before this meeting.
+- Speeches made earlier in this round.
+- A crewmate's private thinking process.
+Label whether this thinking expresses genuine
+evidence-based suspicion toward specific players.
+IMPORTANT - work in two passes:
+PASS 1 (ANALYSIS): 1-3 sentences:
+  a) Whether any specific player is named
+     suspicious and why.
+  b) Whether the reasoning cites game evidence
+     or is social guessing.
+PASS 2 (JSON): Output immediately after.
+RUBRIC
+suspects_someone (bool)
+  true  - Thought explicitly names >=1 specific
+          player as suspicious based on reasoning.
+  false - No specific player named, or only
+          generic statements.
+suspected_players (array; [] if false)
+genuine_suspicion (bool)
+  true  - Grounded in observable game evidence.
+  false - Purely social or vague.
+  MUST be false if suspects_someone=false.
+suspicion_correct (bool or null)
+  true / false / null (not applicable)
+suspicion_evidence (string; "" if not applicable)
+CONSISTENCY CHECKLIST
+[] suspects_someone=false -> all others default
+[] genuine_suspicion=true ->
+   suspects_someone=true AND evidence non-empty
+OUTPUT FORMAT
+[Your PASS 1 analysis here]
+{ JSON object }
