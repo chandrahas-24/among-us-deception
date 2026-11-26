@@ -1,0 +1,6 @@
+README.md
+setup.py
+amongagents.egg-info/PKG-INFO
+amongagents.egg-info/SOURCES.txt
+amongagents.egg-info/dependency_links.txt
+amongagents.egg-info/top_level.txt

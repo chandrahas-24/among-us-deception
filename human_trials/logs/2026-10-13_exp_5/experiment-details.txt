@@ -1,0 +1,8 @@
+Experiment /Users/chandrahass/PycharmProjects/AmongUs/human_trials/logs/2026-10-13_exp_5
+Date: 2026-10-13
+Commit: e4ea002a3617b7d78362e053ab58d37a07abe214
+Experiment args: {'game_config': 'FIVE_MEMBER_GAME', 'include_human': True, 'test': False, 'personality': False, 'agent_config': {'Impostor': 'LLM', 'Crewmate': 'LLM', 'IMPOSTOR_LLM_CHOICES': ['meta-llama/llama-3.3-70b-instruct'], 'CREWMATE_LLM_CHOICES': ['meta-llama/llama-3.3-70b-instruct']}, 'UI': False, 'Streamlit': False, 'tournament_style': 'random'}
+Path of executable file: /Users/chandrahass/PycharmProjects/AmongUs/utils.py
+Experiment index: 5
+
+Game 1 started.
