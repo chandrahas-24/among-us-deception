@@ -1,4 +1,4 @@
-# Among Us deception: Llama vs Gemini lobbies
+# Among Us deception
 
 Code, logs and analysis for the BITS F471 (Introduction to LLMs) project
 "Benchmarking Frontier Agentic Deception in LLMs vs Humans".
